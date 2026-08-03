@@ -1,0 +1,49 @@
+nav {
+
+    background-color: hsl(0, 0%, 14%);
+
+    height: 80px;
+
+    padding: 8px 16px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+img {
+
+    filter: invert(1);
+
+    cursor: pointer;
+
+    user-select: none;
+
+}
+
+nav .menu {
+
+    display: flex;
+    gap: 16px;
+
+}
+
+nav .menu button {
+
+    cursor: pointer;
+
+    color: hsl(0, 0%, 73%);
+
+    transition: 100ms;
+
+}
+
+nav .menu button:hover {
+
+    color: hsl(0, 0%, 93%);
+
+    transition: 100ms;
+
+}
